@@ -18,8 +18,8 @@ jobs:
     steps:
       - name: 登录、写入、读取和清理测试记录
         env:
-          TRANSFER_EMAIL: ${{ secrets.TRANSFER_EMAIL }}
-          TRANSFER_PASSWORD: ${{ secrets.TRANSFER_PASSWORD }}
+          TRANSFER_EMAIL: 2987371922@qq.mail
+          TRANSFER_PASSWORD: ${{ secrets.SUPABASE }}
         run: |
           python3 - <<'PY'
           import json
@@ -33,7 +33,7 @@ jobs:
           email = os.environ['TRANSFER_EMAIL']
           password = os.environ['TRANSFER_PASSWORD']
           if not email or not password:
-              raise SystemExit('请先配置 TRANSFER_EMAIL 和 TRANSFER_PASSWORD Secrets')
+              raise SystemExit('请先配置 SUPABASE Secret（随手传登录密码）')
 
           with urlopen('https://gaoguodong03.github.io/gdBlog/transfer/sync-config.json', timeout=15) as response:
               config = json.load(response)
