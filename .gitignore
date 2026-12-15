@@ -10,6 +10,7 @@
 !/package-lock.json
 !/deploy.sh
 !/DEPLOY.md
+!/AGENTS.md
 !/scaffolds/
 !/source/
 !/themes/

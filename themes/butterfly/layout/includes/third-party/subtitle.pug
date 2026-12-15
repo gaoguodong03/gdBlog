@@ -13,6 +13,10 @@ script.
       }, !{JSON.stringify(typed_option)}))
     },
     run: subtitleType => {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.getElementById('subtitle').textContent = !{JSON.stringify(subContent[0] || config.subtitle)}
+        return
+      }
       if (!{effect}) {
         if (typeof Typed === 'function') {
           subtitleType()

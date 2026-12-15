@@ -17,7 +17,7 @@
 nav:
   # Navigation bar logo image
   # 导航栏logo图片
-  logo: /img/logo.jpg
+  logo: /img/thumbs/logo.webp
   display_title: true
   display_post_title: true
   # Whether to fix navigation bar
@@ -84,10 +84,10 @@ social:
 # --------------------------------------
 # 图片设置
 
-favicon: /img/logo.jpg
+favicon: /img/thumbs/logo.webp
 
 avatar:
-  img: /img/touxiang.jpg
+  img: /img/thumbs/touxiang.webp
   effect: false
 
 # Disable all banner images
@@ -140,7 +140,7 @@ footer_img: transparent
 # 网站背景
 # Can set it to color or image url
 # 可以设置为颜色值或图片URL
-background: /img/bg1.jpg
+background: /img/thumbs/bg1.webp
 
 cover:
   # Disable the cover or not
@@ -150,8 +150,18 @@ cover:
   archives_enable: false
   # When cover is not set, the default cover is displayed
   # 当没有设置封面时，显示默认封面
-  default_cover: 
+  default_cover:
     - /img/logoLLM.png
+  # 首页和分页列表使用小图，文章头图保留原文件。
+  thumbnails:
+    logoLLM.png: /img/thumbs/logoLLM.webp
+    logoInfra.jpg: /img/thumbs/logoInfra.webp
+    logoSkill.png: /img/thumbs/logoSkill.webp
+    logoAgent.png: /img/thumbs/logoAgent.webp
+    logoHelloAgents.png: /img/thumbs/logoHelloAgents.webp
+    logoDao.png: /img/thumbs/logoDao.webp
+    fde-cover-baoyu.png: /img/thumbs/fde-cover-baoyu.webp
+    sdk-calling-styles-cover.png: /img/thumbs/sdk-calling-styles-cover.webp
 
 # Replace Broken Images
 # 替换损坏的图片
@@ -356,64 +366,11 @@ footer:
   owner:
     enable: false  # 是否显示网站所有者信息
     since: 2025   # 网站创建年份
-  custom_text: |  # 自定义页脚文本（支持HTML）
-    <style>
-      .footer {
-        text-align: center;
-        position: relative;
-      }
-      .footer p {
-        margin: 0.5rem 0;
-        line-height: 1;
-      }
-      .copyright {
-        font-size: 1.1rem; 
-        color: #000000;
-        font-weight: 400;
-      }
-      .tagline {
-        font-size: 0.8rem;
-        color: #333333;
-        font-style: italic;
-        font-weight: 500;
-      }
-      .visitor-count {
-        font-size: 0.75rem;
-        color: rgba(0, 0, 0, 0.7);
-        font-weight: 300;
-      }
-      #visitorCount {
-        font-weight: bold;
-      }
-    </style>
-    <div class="footer">
-      <p class="copyright">© 2025 果冻小配方 - 所有权利保留</p>
-      <p class="tagline">> 碎碎念念 岁岁年年 <</p>
-      <p class="visitor-count">访问量: <span id="visitorCount">1024</span> | 你是第 <span id="dailyVisitor">1</span> 位今日访客</p>
+  custom_text: |
+    <div class="site-signature">
+      <p>© 2025 果冻小配方 - 所有权利保留</p>
+      <p>碎碎念念 岁岁年年</p>
     </div>
-    <script>
-      // 确保DOM加载完成后执行
-      document.addEventListener('DOMContentLoaded', function() {
-        // 模拟访问量增长
-        function updateVisitorCount() {
-          const countElement = document.getElementById('visitorCount');
-          let count = parseInt(localStorage.getItem('totalVisitors'), 10) || 1024;
-          count += 1;
-          countElement.textContent = count;
-          localStorage.setItem('totalVisitors', String(count));
-          const today = new Date().toDateString();
-          const dailyData = JSON.parse(localStorage.getItem('dailyVisitors') || '{"date":"", "count":0}');
-          if (dailyData.date !== today) {
-            dailyData.date = today;
-            dailyData.count = 0;
-          }
-          dailyData.count += 1;
-          document.getElementById('dailyVisitor').textContent = dailyData.count;
-          localStorage.setItem('dailyVisitors', JSON.stringify(dailyData));
-        }
-        updateVisitorCount();
-      });
-    </script>
   copyright: false  # 是否显示主题和框架版权信息
 
 
@@ -1217,11 +1174,7 @@ inject:
     - "<style>#article-container.post-content h1:before, h2:before, h3:before, h4:before, h5:before, h6:before { -webkit-animation: avatar_turn_around 1s linear infinite; -moz-animation: avatar_turn_around 1s linear infinite; -o-animation: avatar_turn_around 1s linear infinite; -ms-animation: avatar_turn_around 1s linear infinite; animation: avatar_turn_around 1s linear infinite; }</style>"
 
   bottom:
-    # - <script src="xxxx"></script>
-    # 标题会动态切换
-    - <script src="/config/js/happy-title.js" async></script> # 自己引入
-    #  首页页脚心动鱼鱼
-    - <script src="/config/js/foot.js" async></script> # 自己引入
+
 # CDN Settings
 # Don't modify the following settings unless you know how they work
 CDN:
@@ -1298,7 +1251,7 @@ CDN:
 # hexo-butterfly-swiper
 # see https://akilar.top/posts/8e1264d1/
 swiper:
-  enable: true # 开关
+  enable: false # 开关
   priority: 5 #过滤器优先权
   enable_page: / # 应用页面
   timemode: date #date/updated
@@ -1327,13 +1280,13 @@ categoryBar:
   row: 5 #显示行数，默认两行，超过行数切换为滚动显示
   message:
     - descr: 果冻的航海日记
-      cover: /img/logo.jpg
+      cover: /img/thumbs/logo.webp
     - descr: Hexo
-      cover: /img/logo.jpg
+      cover: /img/thumbs/logo.webp
     - descr: 果冻的奇妙小工具
-      cover: /img/logo.jpg
+      cover: /img/thumbs/logo.webp
     - descr: 果冻的日记本
-      cover: /img/logo.jpg
+      cover: /img/thumbs/logo.webp
     # - descr: 2
     #   cover: /img/12.png
   custom_css: ./css/categorybar.css

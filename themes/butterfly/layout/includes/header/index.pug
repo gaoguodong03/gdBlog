@@ -32,6 +32,9 @@ header#page-header(class=`${headerClassName + isFixedClass}` style=bg_img)
     if globalPageType === 'post'
       include ./post-info.pug
     else if globalPageType === 'home'
+      .petals(aria-hidden="true")
+        each n in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+          i(style=`--x:${n * 9 - 6}%;--delay:-${(n * 7) % 15}s;--duration:${12 + n % 5 * 2}s`)
       #site-info
         h1#site-title=config.title
         if theme.subtitle.enable
