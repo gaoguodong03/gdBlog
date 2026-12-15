@@ -1,0 +1,68 @@
+name: Deploy Hexo to Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    env:
+      TZ: Asia/Shanghai
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - name: Check generated site
+        run: |
+          for file in index.html archives/index.html search.xml transfer/index.html transfer/sync-config.json; do
+            test -s "public/$file" || { echo "::error::Missing public/$file"; exit 1; }
+          done
+          grep -q '/gdBlog/' public/index.html
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          posts = list(Path('source/_posts').rglob('*.md'))
+          for post in posts:
+              header = post.read_text(encoding='utf-8-sig').split('---', 2)
+              if len(header) < 3 or not re.search(r'^date:[ \t]*[\x22\x27]?\d{4}-\d{2}-\d{2}', header[1], re.M):
+                  raise SystemExit(f'{post}: please specify date in the front matter to keep URLs stable')
+          pages = list(Path('public').glob('[0-9][0-9][0-9][0-9]/*/*/*/index.html'))
+          if not pages or len(pages) != len(posts):
+              raise SystemExit(f'Generated {len(pages)} article pages for {len(posts)} Markdown files')
+          print(f'Checked {len(pages)} article pages')
+          PY
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
