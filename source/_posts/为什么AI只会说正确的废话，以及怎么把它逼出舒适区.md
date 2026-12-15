@@ -9,9 +9,10 @@ description: 三周前，OpenAI发了一篇关于Harness Engineering的博文。
 tags:
   - Agent
   - Memory
-  - github
+  - GitHub
   - Codex
 cover: ./img/logoLLM.png
+categories: AI
 ---
 三周前，OpenAI发了一篇关于Harness Engineering的博文。我和社区里一个很厉害的朋友老王各自让自己的Agent做了一份深度调研。我们特意用了同档次的LLM（Claude Opus 4.6 vs GPT-5.4），同一个调研skill，同一个搜索工具Tavily，同一个agentic后端OpenCode，甚至同样的prompt，唯一不同的是两个Agent背后的context：我的Agent接入了我过去一年积累的判断框架和认知体系，老王的Agent没有。结果两边的AI给出了风格完全不同的分析。拿OpenAI和Cursor在harness架构上的收敛来举例：
 

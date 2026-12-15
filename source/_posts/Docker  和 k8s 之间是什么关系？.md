@@ -8,8 +8,9 @@ published:
 created: 2026-10-22
 description:
 tags:
-  - "Agent"
-cover: "./img/logoLLM.png"
+  - Agent
+cover: ./img/cover-vps.svg
+categories: 运维部署
 ---
 
 作为一个程序员，如果你想安装一个 `vim` 编辑下文本，在不同环境里你得执行不同的命令。在 ubuntu，你需要执行 `apt-get install vim` ，在 centos 里，你需要执行 `yum install vim`.

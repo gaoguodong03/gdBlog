@@ -6,9 +6,9 @@ tags:
   - Skills
   - MCP
   - Agent
-categories: 果冻的奇妙小工具
 description: 从专家配置、Skill 复用到会话协作与文件交付，介绍书童四九的核心功能和使用流程。
 cover: ./img/logoZiyouzhiyi.jpg
+categories: AI
 ---
 
 写一篇需要查资料、反复修改、最后配图的文章，往往要经历好几个环节：向一个工具描述需求，到另一个工具找资料，再把结果复制回来写作。修改到一半，还需要重新交代背景，或者到聊天记录里寻找上一个版本。

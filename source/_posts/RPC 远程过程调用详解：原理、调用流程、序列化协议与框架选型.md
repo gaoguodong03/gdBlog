@@ -8,8 +8,9 @@ published: 2026-06-25
 created: 2026-10-28
 description: "RPC 远程过程调用基础详解，讲解 RPC 的核心原理、调用流程、动态代理、序列化协议、网络传输、服务发现，以及 Dubbo、gRPC、Thrift 等常见框架选型。重点围绕 RPC 是什么?、RPC 的原理是什么?、有哪些常见的 RPC 框架？、如何设计并实现一个 RPC 框架？、RPC 等内容展开。"
 tags:
-  - "Agent"
+  - Agent
 cover: "./img/logoLLM.png"
+categories: 运维部署
 ---
 这篇文章会简单介绍一下 RPC 相关的基础概念。
 

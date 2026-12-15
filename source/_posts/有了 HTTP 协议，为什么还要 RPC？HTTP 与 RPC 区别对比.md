@@ -8,8 +8,9 @@ published: 2026-06-12
 created: 2026-10-28
 description: "深入对比 HTTP 与 RPC 的本质区别，解析微服务通信选型。涵盖序列化性能、连接复用、gRPC、RESTful、服务治理等核心知识点。重点围绕 RPC 不是某一个具体协议、光有 TCP 还不够、HTTP 更像访问资源，RPC 更像调用方法、公司内部为什么更常见 RPC？ 等内容展开。结合 JavaGuide 知识。"
 tags:
-  - "Agent"
+  - Agent
 cover: "./img/logoLLM.png"
+categories: 运维部署
 ---
 
 

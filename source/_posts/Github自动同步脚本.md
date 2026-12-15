@@ -2,9 +2,9 @@
 title: Github自动同步脚本
 date: 2025-10-01
 tags:
-  - tools
-categories: 果冻的奇妙小工具
+  - Tools
 cover: ./img/bearbug1.jpg
+categories: 运维部署
 ---
 # 实施步骤
 进入要同步的库中，切换至 Actions，点击后面的 New workflow 项

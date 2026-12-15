@@ -2,10 +2,10 @@
 title: Docker
 date: 2025-10-08
 tags:
-  - tools
+  - Tools
   - Docker
-categories: 果冻的航海日志
-cover: ./img/bearbug1.jpg
+cover: ./img/cover-vps.svg
+categories: 运维部署
 ---
 远程镜像仓库
 本地镜像(镜像是只读的)

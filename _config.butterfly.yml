@@ -399,13 +399,13 @@ aside:
       text: Follow Me
       link: https://github.com/gaoguodong03
   card_announcement:
-    enable: true
+    enable: false
     content: 好事马上发生
 
   card_recent_post:
     enable: true
     # If set 0 will show all
-    limit: 3
+    limit: 5
     # Sort: date / updated
     sort: updated
     sort_order:
@@ -589,8 +589,8 @@ math:
 search:
   # Choose: algolia_search / local_search / docsearch
   # leave it empty if you don't need search
-  use:
-  placeholder:
+  use: local_search
+  placeholder: 搜索文章标题或正文...
 
   # Algolia Search
   algolia_search:

@@ -3,8 +3,8 @@ title: Hexo通过插件隐藏指定文章
 date: 2025-10-02
 tags:
   - Hexo
-categories: 果冻的奇妙小工具
 cover: ./img/logoHexo.jpg
+categories: 运维部署
 ---
 由于本人感觉记不住昨天或者前几天发生的事情, 因此打算写点日记, 但是又没必要让所有人看到, 不必在首页展示, 因此想添加文章隐藏功能. **同时又不想修改Butterfly主题源代码**, 原因在于作为一名开发者，还是想使用增量更新，而不是修改原来的内容. 终于！找到了[hexo-hide-posts](https://github.com/prinsss/hexo-hide-posts)这个Hexo 插件，它能够隐藏指定的文章，并使它们仅可通过链接访问
 

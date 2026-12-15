@@ -3,9 +3,9 @@ date: "2026-04-15 21:31:27"
 title: "04 Agent 经典范式构建"
 data: "2026-04-15"
 tags:
-  - Hello-Agents笔记
-categories: Hello-Agents
+  - Hello-Agents
 cover: ./img/logoHelloAgents.png
+categories: Hello-Agents
 ---
 为了更好地组织智能体的“思考”与“行动”过程，业界涌现出了多种经典的架构范式。在本章中，我们将聚焦于其中最具代表性的三种：
 

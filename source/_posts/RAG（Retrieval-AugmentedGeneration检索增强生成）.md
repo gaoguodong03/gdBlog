@@ -3,10 +3,10 @@ title: RAG（Retrieval-AugmentedGeneration检索增强生成）
 date: 2025-10-01
 tags:
   - LLM
-  - tools
+  - Tools
   - RAG
-categories: 果冻的理论学习
 cover: ./img/logoZiyouzhiyi.jpg
+categories: AI
 ---
 ## 写在前面
 
@@ -52,7 +52,7 @@ Embedding模型就是用来解决这类自然语言检索问题的，它的核�
 
 对于文本类问题，我们通常使用余弦相似度来计算向量之间的距离，余弦相似度的公式如下：
 
-![[ObsidianPicture/Pasted image 20251001091142.png]]
+> [原本地笔记图片已省略]
 
 通过此公式，我们可以计算出向量 A 和 B 等之间的余弦相似度，余弦相似度的值在-1~1之间，值越大表示两个向量越相似。 如果余弦相似度的值大于某个阈值，比如 0.8 ，那么我们就可以认为这两个向量是相似的，也就是问题和知识库中的内容是相关的。
 

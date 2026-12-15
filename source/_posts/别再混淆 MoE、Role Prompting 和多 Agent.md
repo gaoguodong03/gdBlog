@@ -4,10 +4,10 @@ date: "2026-05-31"
 tags:
   - MoE
   - Agent
-  - prompt
+  - Prompt
   - 科普
-categories: 果冻的科普专区
 cover: ./img/moeRoleAgentCover.svg
+categories: AI
 ---
 
 # 写在前面

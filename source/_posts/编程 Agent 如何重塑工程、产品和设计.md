@@ -4,8 +4,8 @@ date: 2026-03-19
 tags:
   - Agent
   - 科普
-categories:
 cover: ./img/logoAgent.png
+categories: AI
 ---
 原文：[How Coding Agents Are Reshaping EPD](https://x.com/hwchase17/status/2031051115169808685)
 

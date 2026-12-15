@@ -8,8 +8,9 @@ published: 2026-10-24
 created: 2026-11-02
 description: "前言 作者：周星星（星仔） 原文：https://zhuanlan.zhihu.com/p/2095863677282996988 大家好，我是星仔。这篇我们聊 OPD（On-Policy Distillation）。 2025 年 10 月，Thinking Machines Lab 在同名博客里"
 tags:
-  - "Agent"
+  - Agent
 cover: "./img/logoLLM.png"
+categories: AI
 ---
 
 ## 前言

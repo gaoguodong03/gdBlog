@@ -4,8 +4,8 @@ date: 2026-01-12
 tags:
   - 调研
   - LLM
-categories: 果冻的科普专区
 cover: ./img/logoLLM.png
+categories: AI
 ---
 ### **背景**
 

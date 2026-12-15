@@ -5,8 +5,8 @@ tags:
   - Tailscale
   - 公网访问
   - Kubernetes
-categories: 果冻的科普专区
-cover: ./img/logoInfra.jpg
+cover: ./img/cover-vps.svg
+categories: 运维部署
 ---
 
 我把「书童四九」部署在一台 miniPC 上。在内网打开应用的 `8100` 端口，就能看到登录页。可要是想让朋友在家里也打开这个页面，该去哪里配？是去 1Panel 加个网站，还是在服务里加个设置？如果服务跑在 K8s 里，又该在哪一层接入？

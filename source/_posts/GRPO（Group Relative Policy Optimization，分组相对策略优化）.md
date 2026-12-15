@@ -6,8 +6,8 @@ tags:
   - 科普
   - LLM
   - 强化学习
-categories: 果冻的科普专区
 cover: ./img/logoLLM.png
+categories: AI
 ---
 **GRPO（Group Relative Policy Optimization，分组相对策略优化）** 是 DeepSeek 在 V3 模型训练中引入的一种**无奖励模型的强化学习对齐技术**。它是一种 RLHF（人类反馈强化学习）的变体或改进方法，旨在更高效、更稳定地训练模型与人类偏好对齐。
 [[RLHF（Reinforcement Learning from Human Feedback，基于人类反馈的强化学习）|RLHF（Reinforcement Learning from Human Feedback，基于人类反馈的强化学习）]]

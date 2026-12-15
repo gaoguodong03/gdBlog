@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Gemini &amp; Multimodal AI Cover</title>
+  <desc id="desc">Stylized Gemini four-point sparkle emblem on a clean slate-blue gradient backdrop.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="930" cy="140" r="220" fill="#3b82f6" opacity="0.12"/>
+  <circle cx="240" cy="520" r="180" fill="#8b5cf6" opacity="0.12"/>
+  <g transform="translate(880 315)">
+    <path d="M0 -140 C14 -52 52 -14 140 0 C52 14 14 52 0 140 C-14 52 -52 14 -140 0 C-52 -14 -14 -52 0 -140 Z" fill="url(#spark)"/>
+    <path d="M-115 -115 C-108 -78 -78 -108 -41 -115 C-78 -122 -108 -152 -115 -189 C-122 -152 -152 -122 -189 -115 C-152 -108 -122 -78 -115 -115 Z" fill="#93c5fd" opacity="0.75"/>
+  </g>
+  <rect x="84" y="176" width="118" height="36" rx="18" fill="#1e40af" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="143" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#dbeafe">AI · GEMINI</text>
+  <text x="84" y="286" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" fill="#ffffff">Gemini &amp; Models</text>
+  <text x="84" y="346" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#cbd5e1">Multimodal Reasoning · API · Ecosystem Notes</text>
+  <line x1="84" y1="396" x2="420" y2="396" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+</svg>

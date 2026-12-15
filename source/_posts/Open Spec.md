@@ -4,8 +4,8 @@ date: 2026-01-12
 tags:
   - 科普
   - LLM
-categories: 果冻的科普专区
 cover: ./img/logoLLM.png
+categories: AI
 ---
  **框架定位**  
 Open Spec是一款专为**AI编码助手**设计的开源规范驱动开发(Spec-Driven Development)框架，旨在解决AI编码过程中因需求不明确导致的**不可预测性问题**。其核心价值在于通过轻量级工作流，使开发团队与AI助手在编码前达成需求共识，特别优化了**现有项目的增量迭代场景**（从1到N阶段）。

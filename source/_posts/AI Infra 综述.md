@@ -2,11 +2,11 @@
 title: AI Infra 综述
 date: 2026-01-07
 tags:
-  - infra
+  - Infra
   - 总结
   - 调研
-categories: 果冻的理论学习
 cover: ./img/logoInfra.jpg
+categories: AI
 ---
 AI Infra（人工智能基础设施）是为支持人工智能开发、训练、部署及规模化应用而构建的技术**底层体系**
 

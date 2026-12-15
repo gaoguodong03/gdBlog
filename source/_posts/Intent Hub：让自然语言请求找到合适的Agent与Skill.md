@@ -5,9 +5,9 @@ tags:
   - 项目实践
   - 语义路由
   - Qdrant
-categories: 果冻的奇妙小工具
 description: 通过订单查询与配送延误案例，介绍 Intent Hub 的意图配置、在线测试、负例反馈、诊断与增量同步。
-cover: ./img/logoZiyouzhiyi.jpg
+cover: ./img/cover-intent.svg
+categories: AI
 ---
 
 一个系统里有了多个 Agent 或 Skill，接下来就会遇到能力选择问题：用户说“我的快递到哪里了”，应该交给物流查询；说“包裹已经超过预计送达时间”，更适合进入配送延误处理。

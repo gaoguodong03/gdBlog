@@ -8,7 +8,8 @@ created: 2026-10-22
 description:
 tags:
   - Agent
-cover: ./img/logoDeepsearch.jpg
+cover: ./img/cover-vps.svg
+categories: 运维部署
 ---
 
 

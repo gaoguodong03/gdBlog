@@ -5,8 +5,8 @@ tags:
   - OpenClaw
   - Agent
   - LLM
-categories: 果冻的奇妙小工具
 cover: ./img/logoOpenClaw.png
+categories: AI
 ---
 ## OpenClaw 接入飞书
 **效果**：接入飞书后，无需打开浏览器和PowerShell界面，直接在飞书客户端（手机/电脑端）就能向Copaw发送指令，实现远程交互。

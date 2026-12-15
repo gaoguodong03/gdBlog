@@ -4,10 +4,10 @@ date: 2025-10-09
 tags:
   - Dify
   - LLM
-  - tools
+  - Tools
   - Docker
-categories: 果冻的奇妙小工具
 cover: ./img/logoDify.jpg
+categories: AI
 ---
 ## 什么是Dify？
 

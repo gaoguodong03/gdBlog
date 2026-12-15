@@ -2,9 +2,9 @@
 title: JSON
 date: 2025-09-29
 tags:
-  - tools
-categories: 果冻的奇妙小工具
+  - Tools
 cover: ./img/bearbug1.jpg
+categories: 运维部署
 ---
 JSON是一种文本数据格式!
 

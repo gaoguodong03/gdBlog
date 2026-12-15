@@ -3,8 +3,8 @@ title: 与其说 AI First，不如说软件工程 First
 date: 2026-04-21
 tags:
   - 科普
-categories: 果冻的航海日志
 cover: ./img/logoLLM.png
+categories: AI
 ---
 
 ![为什么你的"AI 优先"战略可能大错特错？](https://raw.githubusercontent.com/gaoguodong03/gdBlogPic/img/img/20261102203306754.jpg)

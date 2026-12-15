@@ -4,9 +4,9 @@ date: 2026-01-12
 tags:
   - 科普
   - MCP
-  - skill
-categories: 果冻的科普专区
+  - Skills
 cover: ./img/logoLLM.png
+categories: AI
 ---
 <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=115772185649069&bvid=BV1GYBVBQEPm&cid=34940912199&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 ## Skills 是什么？
@@ -24,7 +24,7 @@ cover: ./img/logoLLM.png
 - **资源文件**——辅助技能运行的必要材料（如代码片段、流程文档等）。
     
 
-![[ObsidianPicture/Pasted image 20260112094242.png]]
+> [原本地笔记图片已省略]
 Claude 只会在需要时，动态加载对应的 Skills。
 
 类似于给 AI 助手装上专业“技能包”，以便完成一些特定的复杂工作。

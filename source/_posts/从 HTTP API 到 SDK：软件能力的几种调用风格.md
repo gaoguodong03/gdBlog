@@ -6,8 +6,8 @@ tags:
   - API
   - 软件工程
   - 架构
-categories: 果冻的理论学习
 cover: ./img/sdk-calling-styles-cover.png
+categories: 运维部署
 ---
 
 最近在讨论项目里的一个模块怎么接入。导师提了一句：“这里最好用 SDK 接入，不要直接 HTTP 接入。”

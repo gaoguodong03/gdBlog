@@ -5,8 +5,8 @@ tags:
   - 科普
   - 前端
   - 可访问性
-categories: 果冻的科普专区
 cover: ./img/dom-accessibility-tree-cover.svg
+categories: 运维部署
 ---
 
 我们平时打开一个网页，看到的是按钮、文字、图片、输入框。

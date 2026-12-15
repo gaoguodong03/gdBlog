@@ -5,8 +5,8 @@ tags:
   - Agent
   - GUI Agent
   - 调研
-categories: 果冻的理论学习
 cover: ./img/gui-agent-architecture-cover.svg
+categories: AI
 ---
 
 过去我们聊 Agent，很多时候聊的是“文本世界里的 Agent”。

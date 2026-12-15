@@ -10,6 +10,7 @@ description: 如何让 Agent 安全地执行代码：Sandbox Runtime 原理解�
 tags:
   - Agent
 cover: ./img/logoLLM.png
+categories: AI
 ---
 ## 如何让 Agent 安全地执行代码：Sandbox Runtime 原理解析
 

@@ -9,6 +9,7 @@ description: 一本关于 AI Agent 设计原理与工程实践的开源书。
 tags:
   - Agent
 cover: ./img/logoAIAgent.png
+categories: AI
 ---
 前九章围绕单个 Agent 展开：先构建上下文、知识、工具与交互能力，再通过评估、后训练和持续进化让它长期变好。本章把问题从“如何构建和改进一个 Agent”推进到“如何组织多个 Agent”——让它们通过分工、通信与相互验证完成单个 Agent 难以承担的任务。
 

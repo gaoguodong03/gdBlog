@@ -5,8 +5,8 @@ tags:
   - MoE
   - LLM
   - 架构
-categories: 果冻的理论学习
 cover: ./img/logoLLM.png
+categories: AI
 ---
 
 # 写在前面

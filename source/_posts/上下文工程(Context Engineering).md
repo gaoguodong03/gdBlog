@@ -5,8 +5,8 @@ tags:
   - 调研
   - ContextEngineering
   - LLM
-categories: 果冻的理论学习
 cover: ./img/logoZiyouzhiyi.jpg
+categories: AI
 ---
 ## **前言**
 

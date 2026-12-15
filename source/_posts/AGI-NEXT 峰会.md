@@ -8,8 +8,8 @@ tags:
   - 调研
   - 总结
   - LLM
-categories: 果冻的科普专区
-cover: ./img/logoLLM.png
+cover: ./img/cover-conference.svg
+categories: AI
 ---
 
 Q1: 为什么说Chat时代已经结束？

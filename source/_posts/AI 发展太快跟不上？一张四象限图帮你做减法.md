@@ -3,8 +3,8 @@ title: AI 发展太快跟不上？一张四象限图帮你做减法
 date: 2026-04-22
 tags:
   - 科普
-categories: 果冻的航海日志
 cover: ./img/logoLLM.png
+categories: AI
 ---
 ![AI 发展太快跟不上？一张四象限图帮你做减法](https://raw.githubusercontent.com/gaoguodong03/gdBlogPic/img/img/20261102203153902.jpg)
 

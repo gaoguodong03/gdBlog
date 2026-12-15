@@ -6,8 +6,8 @@ tags:
   - AST
   - 科普
   - 编辑器
-categories: 果冻的科普专区
 cover: ./img/logoLLM.png
+categories: 运维部署
 ---
 
 前两天在翻一些工具的文档时，看到两个反复出现的缩写：**LSP** 和 **AST**。网上的解释要么太学术，要么太简略——"AST 是抽象语法树""LSP 是语言服务器协议"——但真正的问题一直没解开：

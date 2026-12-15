@@ -2,11 +2,11 @@
 title: 从 Claude Code 提炼三大核心框架：Skill、SubAgent 与 MCP 的深度解析
 date: 2026-03-12
 tags:
-  - skill
+  - Skills
   - MCP
   - Agent
-categories: 果冻的航海日志
 cover: ./img/logoLLM.png
+categories: AI
 ---
 
 > **摘要**：Claude Code 不仅仅是一个编程助手，它背后隐藏着三个通用的软件工程与系统设计框架：**Skill（技能封装框架）**、**SubAgent（分层代理架构）**和 **MCP（模型上下文协议）**。本文剥离具体的配置指令，深入探讨这三个框架的设计哲学、核心机制及其在构建通用 AI 系统中的应用价值。

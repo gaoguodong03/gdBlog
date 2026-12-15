@@ -4,8 +4,8 @@ date: 2026-04-22
 tags:
   - 架构
   - 科普
-categories: 果冻的航海日志
 cover: ./img/logoLLM.png
+categories: AI
 ---
 作者：Peter Pang 原文：[Why Your “AI-First” Strategy Is Probably Wrong](https://x.com/intuitiveml/article/2043545596699750791)
 

@@ -5,15 +5,15 @@ tags:
   - LLM
   - DeepSearch
   - 调研
-categories: 果冻的理论学习
 cover: ./img/logoZiyouzhiyi.jpg
+categories: AI
 ---
 ## 论文调研
 
 [综述论文A Comprehensive Survey of Deep Research: Systems, Methodologies, and Applications](https://arxiv.org/pdf/2506.12594)
 该综述由浙江大学徐仁军和彭静雯撰写，系统研究了**Deep Research 系统**这一快速发展的领域 —— 这类系统通过整合**大型语言模型（LLMs）、先进信息检索技术和自主推理能力**，实现复杂研究工作流的自动化；综述分析了 2023 年以来出现的**80 多个商业和非商业系统**（如 OpenAI/DeepResearch、Gemini/DeepResearch 等），提出了基于 “基础模型与推理引擎、工具利用与环境交互、任务规划与执行控制、知识合成与输出生成” 的**四层技术分类体系**，探讨了系统在学术、科学、商业、教育等领域的架构模式与应用适配性，指出当前系统在信息准确性、隐私、知识产权等方面的技术与伦理挑战，并明确了先进推理架构、多模态融合、领域专业化等**未来研究方向**，同时提供了相关资源库（[https://github.com/scienceaix/deepresearch](https://github.com/scienceaix/deepresearch)）支持进一步研究
 
-![[ObsidianPicture/Pasted image 20251001221837.png]]
+> [原本地笔记图片已省略]
 
 ```xmind
 ## **综述基础信息**

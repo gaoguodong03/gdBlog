@@ -6,8 +6,8 @@ tags:
   - Agent
   - 工程
   - 科普
-categories: 果冻的科普专区
 cover: ./img/fde-cover-baoyu.png
+categories: AI
 ---
 
 原文：[Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？](https://baoyu.io/blog/2026-05-15/forward-deployed-engineer)

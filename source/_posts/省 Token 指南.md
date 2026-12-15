@@ -3,8 +3,8 @@ title: 省 Token 指南
 date: 2026-04-22
 tags:
   - 科普
-categories: 果冻的科普专区
 cover: ./img/logoLLM.png
+categories: AI
 ---
 ![Claude Code 省 Token 指南：慎用 1M 上下文，不开新会话或者总是开新会话都不对](https://raw.githubusercontent.com/gaoguodong03/gdBlogPic/img/img/20261102203450936.jpg)
 

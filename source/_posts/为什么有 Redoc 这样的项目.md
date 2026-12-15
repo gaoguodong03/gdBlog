@@ -6,8 +6,8 @@ tags:
   - OpenAPI
   - Redoc
   - Swagger UI
-categories: 果冻的科普专区
 cover: ./img/logoInfra.jpg
+categories: 运维部署
 ---
 
 如果我想把「晚上记得发周报」存在一个自己取名叫 `test` 的字段里，可以吗？

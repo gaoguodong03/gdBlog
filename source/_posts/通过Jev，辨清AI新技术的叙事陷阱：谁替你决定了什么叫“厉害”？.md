@@ -7,8 +7,9 @@ published:
 created: 2026-10-30
 description: "面对AI新技术，我们究竟应该如何决定是否需要学，是否应该用？这需要搞清楚一个新技术常见的叙事陷阱：先定义“厉害”，再用比较证明自己。我们用最近出圈的Jev做案例，讲述我们的新技术分析五层方法论。也通过MCP与Claude Code等历史判断，把这个方法运用起来。"
 tags:
-  - "Agent"
+  - Agent
 cover: "./img/logoLLM.png"
+categories: AI
 ---
 ## TL;DR
 

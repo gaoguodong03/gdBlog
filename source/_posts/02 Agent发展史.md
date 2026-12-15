@@ -3,9 +3,9 @@ date: "2026-04-15 19:24:07"
 title: "02 Agent发展史"
 data: "2026-04-15"
 tags:
-  - Hello-Agents笔记
-categories: Hello-Agents
+  - Hello-Agents
 cover: ./img/logoHelloAgents.png
+categories: Hello-Agents
 ---
 ![image.png](https://raw.githubusercontent.com/gaoguodong03/gdBlogPic/img/img/20260415200354332.png)
 

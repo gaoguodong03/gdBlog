@@ -6,8 +6,8 @@ tags:
   - LLM
   - 科普
   - 调研
-categories: 果冻的科普专区
-cover: ./img/
+cover: ./img/logoAgent.png
+categories: AI
 ---
 
 > **摘要**：当 AI 能写出百万行代码，真正的挑战不再是“如何写得更好”，而是“如何驾驭它”。本文深入解析 2026 年由 OpenAI 正式提出的 **Harness Engineering（驾驭工程）** 范式，探讨其核心背景、关键机制（特别是回压机制），以及业内顶尖团队如何通过构建环境、工具和反馈循环，让智能体在无人干预下可靠工作。

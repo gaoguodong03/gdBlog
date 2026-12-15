@@ -3,8 +3,8 @@ title: FOMO（Fear of Missing Out，错失恐惧症）
 date: 2026-03-10
 tags:
   - 心态
-categories: 道不可言言而非也
 cover: ./img/logoDao.png
+categories: 运维部署
 ---
 **事件背景**
 

@@ -5,9 +5,9 @@ tags:
   - DeepSearch
   - LLM
   - RAG
-  - tools
-categories: 果冻的理论学习
+  - Tools
 cover: ./img/logoDeepsearch.jpg
+categories: AI
 ---
 [2022 年 11 月 30 日](https://openai.com/index/chatgpt/)，OpenAI 正式发布 ChatGPT 产品，仅两个月后，其月活用户就突破了 1 个亿，成为历史上增长最快的消费类应用之一。一时之间，生成式 AI 技术遍地开花，国内外科技大厂紧锣密鼓纷纷入场，各种大模型和 AI 产品以星火燎原之势涌现出来。
 
@@ -30,7 +30,7 @@ ChatGPT 的发布对传统搜索（如 Google）和问答社区（如 StackOverf
 ### 技术原理
 
 **AI + 搜索** 的本质是 **朴素 RAG**，我曾在 [使用 Embedding 技术打造本地知识库助手](https://www.aneasystone.com/archives/2023/07/doc-qa-using-embedding.html) 这篇笔记中简单介绍过 RAG 的基本流程，如下图所示：
-![[ObsidianPicture/Pasted image 20251002220318.png]]
+> [原本地笔记图片已省略]
 可以看出它的实现非常简单，唯一的难点是知识库文档和用户问题的向量化以及向量检索，而 **AI + 搜索** 则更简单，直接拿着用户问题去调搜索引擎的接口就行了.
 
 关于如何组织搜索结果和用户问题，可以参考 [DeepSeek 公开的 Prompt](https://github.com/deepseek-ai/DeepSeek-R1#official-prompts)：
@@ -58,7 +58,7 @@ search_answer_zh_template = \
 ## AI + 深度搜索（Deep Search）
 
 **朴素 RAG** 的弊端很快便浮现了出来：**RAG 中最核心的问题是 R，也就是检索**，在面对模糊问题时，检索结果的精确性往往不高，面对复杂问题时，单次检索又不足以获取足够的上下文信息；为了解决这些问题，人们又提出了 **高级 RAG** 和 **模块化 RAG** 等概念，通过 **查询重写（Query Rewriting）**、**查询扩展（Query Expansion）** 等方法将用户的原始问题转换成更清晰、更适合检索的任务，这种方法也被称为 **查询转换（Query Transformation）**：
-![[ObsidianPicture/Pasted image 20251002220630.png]]
+> [原本地笔记图片已省略]
 
 在过去的一年里，RAG 技术日新月异，感兴趣的可以参见我之前写的 [高级 RAG 技术学习笔记](https://www.aneasystone.com/archives/2024/06/advanced-rag-notes.html) 这篇笔记。
 
@@ -80,15 +80,15 @@ search_answer_zh_template = \
     - 找出所有总部在加州、员工超过1万人，且创始人毕业于斯坦福的科技公司。
 
 2024 年上半年，微软公开了 **Graph RAG** 的论文 [From Local to Global: A Graph RAG Approach to Query-Focused Summarization](https://arxiv.org/abs/2404.16130)，将知识图谱的概念引入 RAG 中，通过结构化信息提升大模型生成内容的准确性、相关性和可解释性。在年中的时候，[Graph RAG](https://github.com/microsoft/graphrag) 正式开源，在社区引起了相当的热度，在很短时间内就超过了上万星标。
-![[ObsidianPicture/Pasted image 20251002220713.png]]
+> [原本地笔记图片已省略]
 
 ### Agentic RAG
 
 上面这些 RAG 的流程基本上都是线性的，遵循着 **检索-生成-结束** 这样的固定流程。后来，随着智能体的兴起，又出现了 [Agentic RAG](https://arxiv.org/pdf/2501.09136) 的概念，这是传统 RAG 的进阶范式，将智能体的任务规划、工具使用、反思重试等机制引入 RAG 流程中。
-![[ObsidianPicture/Pasted image 20251002220750.png]]
+> [原本地笔记图片已省略]
 
 智能体的核心是 **思考-行动-观察** 循环，这三个组件在一个持续的循环中协同工作，从而实现智能体的自主性、交互性和决策能力。将智能体引入 RAG 系统，可以让其具备更动态、更灵活的检索与生成能力；最直观的表现就是反复的检索，比如切换不同的数据源（工具使用），切换不同的检索词（子任务拆解、反思），直到用户问题解决为止。
-![[ObsidianPicture/Pasted image 20251002221341.png]]
+> [原本地笔记图片已省略]
 Agentic RAG 的典型能力如下：
 
 - **动态检索**：根据生成内容的中间结果，决定是否需要二次检索，发现答案不完整时自动触发新搜索；或者根据问题类型主动选择检索源，比如优先查数据库还是通用搜索引擎；
@@ -104,14 +104,14 @@ Agentic RAG 的典型能力如下：
 接下来，我们再来看下什么是 **深度搜索（Deep Search）**？其实，目前学术界并没有这个概念的明确定义，只是有几个产品或开源项目是以这个命名的，比如 [Grok 3](https://x.ai/news/grok-3) 中推出的 DeepSearch 和 DeeperSearch 功能, 在回答问题时会经过 **思考-搜索-分析-验证** 等步骤. 这和上面的 Agentic RAG 使用的 **思考-行动-观察** 循环如出一辙，所以本质上来说，**Deep Search 就是 Agentic RAG**。
 
 另一个是 Jina AI 推出的 [深度搜索 API](https://jina.ai/deepsearch/) 服务，它会对用户的问题进行广泛搜索并经过多次迭代，然后给出答案。
-![[ObsidianPicture/Pasted image 20251002221520.png]]
+> [原本地笔记图片已省略]
 这个 API 和 OpenAI 的接口基本一致，所以很容易接入我们的应用中，官方也提供了 [对话页面](https://search.jina.ai/) 可以体验。同时，这还是一个开源项目，项目名叫 [jina-ai/node-DeepResearch](https://github.com/jina-ai/node-DeepResearch)，虽然名称里有 DeepResearch 但是实际上它只有 DeepSearch 的功能，感兴趣的同学可以去扒一扒它的源码，官方还贴心地写了两篇公众号文章对其实现原理做了详细的讲解，推荐一读：
 
 - [DeepSearch 与 DeepResearch 的设计和实现](https://mp.weixin.qq.com/s/-pPhHDi2nz8hp5R3Lm_mww)
 - [DeepSearch/DeepResearch 中最优文本段选择和 URL 重排](https://mp.weixin.qq.com/s/apnorBj4TZs3-Mo23xUReQ)
 
 还有一个是 [Zilliz](https://zilliz.com/) 公司（就是开源 Milvus 向量数据库的那家公司）开源的项目 [zilliztech/deep-searcher](https://github.com/zilliztech/deep-searcher)：
-![[ObsidianPicture/Pasted image 20251002221705.png]]
+> [原本地笔记图片已省略]
 
 细读它的源码可以发现，它主要分为两个部分：
 
@@ -123,7 +123,7 @@ Agentic RAG 的典型能力如下：
 
 下面是我画的一个粗略的流程图：
 ![zilliz-deep-searcher-2.png](https://raw.githubusercontent.com/gaoguodong03/gdBlogPic/img/img/20261102203541919.png "zilliz-deep-searcher-2.png")
-![[ObsidianPicture/Pasted image 20251002221743.png]]
+> [原本地笔记图片已省略]
 其中 `ChainOfRAG` 借鉴了 [Chain-of-Retrieval Augmented Generation](https://arxiv.org/abs/2501.14342) 这篇论文中的思路。可以看到两种 Agent 都具备 Agentic RAG 循环的特点，循环里的每一步都是通过调用大模型来实现的，使用了不少的 Prompt 技巧。
 
 和 Jina AI 的 `node-DeepResearch` 项目对比一下可以发现，Zilliz 的 `deep-searcher` 依赖于向量数据库，着重聚焦于对私有数据的深度检索。虽然两者都有使用 [Jina Reader](https://jina.ai/reader) 接口，但是 `node-DeepResearch` 是作为搜索接口，用户对话时实时请求，而 `deep-searcher` 是用来构建离线数据。另外，Zilliz 也发布了几篇公众号文章，不过其标题和内容颇具争议，在网上引发了不少的讨论，也可以参考下。
@@ -330,7 +330,7 @@ Gemini 的 Deep Research 功能可以结合思考模型和联网搜索对话题�
 
 下面是大致的程序流程图
 
-![[ObsidianPicture/Pasted image 20251002222411.png]]
+> [原本地笔记图片已省略]
 
 此外，有热心网友为这个程序做了 [Web 页面](https://github.com/AnotiaWang/deep-research-web-ui)，你也可以 [在线体验](https://deep-research.ataw.top/)：
 
@@ -386,7 +386,7 @@ OpenDeepSearch 可以作为工具库直接调用：
 
 虽然这个项目的名字叫做 Deep Search，但是我觉得也可以将它划到 Deep Research 的范畴，主要在于它处理搜索结果的过程很值得学习，下面是调用 `OpenDeepSearchTool` 的流程图：
 
-![[ObsidianPicture/Pasted image 20251002222545.png]]
+> [原本地笔记图片已省略]
 
 这里有几个点比较值得关注：
 
@@ -397,7 +397,7 @@ OpenDeepSearch 可以作为工具库直接调用：
 
 可以看出 OpenDeepSearch 更擅长问答场景而不是报告生成，经过对搜索结果一系列的处理，OpenDeepSearch 在 [SimpleQA](https://openai.com/index/introducing-simpleqa/) 单跳查询方面的表现与闭源搜索产品相当，在 [FRAMES](https://huggingface.co/datasets/google/frames-benchmark) 多跳查询上表现远超闭源搜索产品
 
-![[ObsidianPicture/Pasted image 20251002222651.png]]
+> [原本地笔记图片已省略]
 
 感兴趣的可以看下他们的 [论文](https://arxiv.org/abs/2503.20201)。
 

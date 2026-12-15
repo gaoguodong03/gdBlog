@@ -1,8 +1,6 @@
 # 果冻小配方 · AI 维护指南
 
-这是 Hexo 8 + Butterfly 的中文博客。[线上站点](https://gaoguodong03.github.io/gdBlog/) 部署在子路径 `/gdBlog/`。先读本文件与 [DEPLOY.md](DEPLOY.md)，再执行 `git status -sb`，确认当前分支、已暂存内容和用户已有的改动。以下路径均相对仓库根目录。
-
-本机如有 `~/.codex/RTK.md`，先按其中的命令包装规则操作。
+这是 Hexo 8 + Butterfly 的中文博客，定位为**个人收藏夹与个人知识库**（主要记录 AI、VPS、Hexo 部署与工程实践，日常主要通过全站搜索回看）。[线上站点](https://gaoguodong03.github.io/gdBlog/) 部署在子路径 `/gdBlog/`。先读本文件与 [DEPLOY.md](DEPLOY.md)，再执行 `git status -sb`，确认当前分支、已暂存内容和用户已有的改动。以下路径均相对仓库根目录。
 
 ## 文件放在哪里
 
@@ -32,17 +30,27 @@
 title: "文章标题"
 date: "2026-12-15"
 tags:
-  - 技术笔记
-categories: 果冻的科普专区
+  - AI
+categories: AI
 cover: ./img/logoLLM.png
 ---
 ```
 
-- 日期换成用户指定的日期或实际发表日期，时区为北京时间。必须有 `date`，旧稿的 `data`、`created`、`published` 不能代替它。旧文的日期和文件名共同决定网址，未经要求不要改动。
-- 默认用中文。保留用户指定的标题、原始链接和术语，从具体问题切入，用例子讲清原理、取舍与实践。沿用已有分类，如「果冻的理论学习」「果冻的航海日志」「果冻的奇妙小工具」和 `Hello-Agents`。
-- 优先复用合适的封面。新图用描述性的 ASCII 文件名，建议单张控制在 200 KB 内，优先 SVG 或 WebP。核对大小写和扩展名，不能只填目录。正文截图不要堆在封面目录。
-- 正文图示例为 `![说明](https://raw.githubusercontent.com/gaoguodong03/gdBlogPic/img/img/<timestamp>.png)`。没有图床地址时，先确认是否改用本地资源。避免新增 Obsidian 专用的 `![[...]]`。
-- 正文中的本地 Markdown 图片可写 `/article-assets/<slug>/图名.svg`，Hexo 会补站点前缀。原生 HTML、iframe 和注入脚本须检查最终网址，避免漏写或重复 `/gdBlog/`。
+- 日期换成用户指定的日期或实际发表日期，时区为北京时间。必须有 `date`（格式 `YYYY-MM-DD`，CI 会校验），旧稿的 `data`、`created`、`published` 不能代替它。旧文的日期和文件名共同决定网址，未经要求不要改动。
+- **写作风格（知识库笔记风）**：默认用中文。保留用户指定的标题、原始链接和术语，行文精炼直给，优先按「核心问题 / 原理要点 / 实践或命令 / 参考链接」组织，方便日后通过全站搜索回看。
+- **分类精简**：新文章优先归入 `AI` 或 `运维部署` 两个大类；不再刻意维护复杂目录树，历史文章原有分类（如「果冻的理论学习」「果冻的航海日志」「果冻的奇妙小工具」「Hello-Agents」）保持原样不改。
+- **暂不配图约定**：用户未提供图床链接且未要求本地插图时，正文保持纯文字（需要结构说明时用代码块、表格或文字结构图代替），不强求配正文图；避免新增 Obsidian 专用的 `![[...]]`。
+- **封面复用速查**（均位于 `source/img/`，写作时优先直接复用，新封面用 SVG/WebP 控制在 200 KB 内，核对大小写和扩展名，正文截图不要堆在封面目录）：
+  - 通用大模型 / LLM：`./img/logoLLM.png`
+  - Gemini / 多模态：`./img/cover-gemini.svg`（或 `./img/logoGoogle.jpg`）
+  - 意图识别 / 路由分类：`./img/cover-intent.svg`
+  - AI Agent / 工作流：`./img/logoAIAgent.png`、`./img/logoAgent.png`
+  - 技术大会 / 峰会纪要：`./img/cover-conference.svg`
+  - AI Infra / 基础设施：`./img/logoInfra.jpg`
+  - VPS / 服务器与运维部署：`./img/cover-vps.svg`
+  - Hexo / 博客搭建：`./img/logoHexo.jpg`
+  - 其他专项：`./img/logoClaude.png`、`./img/logoSkill.png`、`./img/logoDeepsearch.jpg`、`./img/logoDify.jpg`
+- 正文图（如有图床）示例为 `![说明](https://raw.githubusercontent.com/gaoguodong03/gdBlogPic/img/img/<timestamp>.png)`。本地 Markdown 图片可写 `/article-assets/<slug>/图名.svg`，Hexo 会补站点前缀。原生 HTML、iframe 和注入脚本须检查最终网址，避免漏写或重复 `/gdBlog/`。
 
 ## 首页维护
 
@@ -52,8 +60,8 @@ cover: ./img/logoLLM.png
 
 ## 验证和发布
 
-1. 首次安装或锁文件变化后使用 Node.js 24 执行 `npm ci`。在已配置 RTK 的环境按本机规则执行命令，例如 `rtk proxy npx hexo generate`。其他环境可直接执行 `npx hexo generate`。检查日志中的错误以及生成的页面。
-2. 执行 `npm run server`，查看 [本地首页](http://localhost:4000/gdBlog/) 和改动页面。检查标题、封面、正文、移动端显示、控制台与资源请求。修改首页时对比冷加载传输量，并验证减少动态效果的系统设置。
-3. 只写作、修改或预览时停在本地。用户明确要求发布后，逐个暂存获准公开的文件，检查 `git diff --cached --stat`、`git diff --cached` 和 `git log origin/main..HEAD`。不要清理、覆盖或夹带其他人的改动。
+1. 首次安装或锁文件变化后使用 Node.js 24 执行 `npm ci`。日常写文章无需启动 `npm run server` 预览，直接运行 `npm run build`（或 `npx hexo generate`），检查构建日志有无报错，并确认文章 front-matter 包含 `date: YYYY-MM-DD`、生成的 `public/` 页面与搜索索引 `public/search.xml` 正常产出。
+2. 仅修改样式、布局或脚本时，如需要再启动 `npm run server` 检查 [本地首页](http://localhost:4000/gdBlog/)、控制台与移动端显示。
+3. 只写作或修改时停在本地，把文章正文或改动摘要发给用户审阅。用户明确要求发布后，逐个暂存获准公开的文件，检查 `git diff --cached --stat`、`git diff --cached` 和 `git log origin/main..HEAD`。不要清理、覆盖或夹带其他人的改动。
 4. **推送到 main 就会发布。** 提交后执行 `git push`。干净工作区也可用 `npm run deploy` 或 `bash deploy.sh` 推送已有提交。不要运行旧的 `hexo deploy`、强制推送或覆盖静态回退分支 `master`。
 5. 核对 [Actions](https://github.com/gaoguodong03/gdBlog/actions/workflows/pages.yml) 中对应提交的构建和部署结果，再检查线上网址。向用户区分本地完成、已推送和已上线，并给出文件及验证结果。

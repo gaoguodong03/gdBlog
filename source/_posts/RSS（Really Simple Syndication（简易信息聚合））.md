@@ -3,8 +3,8 @@ title: RSS（Really Simple Syndication（简易信息聚合））
 date: 2026-01-01
 tags:
   - 科普
-categories: 果冻的科普专区
-cover: ./img/
+cover: ./img/logoInfra.jpg
+categories: 运维部署
 ---
 [订阅方法](https://sspai.com/post/101702)
 [folo](https://app.folo.is/timeline/articles/all/pending)

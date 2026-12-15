@@ -5,8 +5,8 @@ tags:
   - Agent
   - 多智能体
   - 组会汇报
-categories: 果冻的航海日志
 cover: ./img/logoAgent.png
+categories: AI
 ---
 
 本次汇报围绕 Agent-to-Agent 通信与 A2SL 展开，涵盖通信内容和语义需求、AutoForm 本地复现，以及 C / T / R 三个设计方向。

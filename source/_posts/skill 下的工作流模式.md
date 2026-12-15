@@ -2,10 +2,10 @@
 title: skill 下的工作流模式
 date: 2026-03-10
 tags:
-  - skill
+  - Skills
   - LLM
-categories: 果冻的科普专区
 cover: ./img/logoSkill.png
+categories: AI
 ---
 # 进化还是终结？有了 Skill 之后，工作流模式会消失吗？
 

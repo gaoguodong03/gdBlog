@@ -3,10 +3,10 @@ title: MCP(Model Context Protocol模型上下文协议)
 date: 2025-09-30
 tags:
   - LLM
-  - tools
+  - Tools
   - MCP
-categories: 果冻的理论学习
 cover: ./img/logoZiyouzhiyi.jpg
+categories: AI
 ---
 MCP 起源于 2024 年 11 月 25 日, 定义了应用程序和 AI 模型之间交换上下文信息的方式。这使得开发者能够**以一致的方式将各种数据源、工具和功能连接到 AI 模型**（一个中间协议层），就像 USB-C 让不同设备能够通过相同的接口连接一样。MCP 的目标是创建一个通用标准，使 AI 应用程序的开发和集成变得更加简单和统一。
 

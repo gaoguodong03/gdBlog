@@ -5,8 +5,8 @@ tags:
   - 科普
   - 调研
   - 强化学习
-categories: 果冻的科普专区
 cover: ./img/logoLLM.png
+categories: AI
 ---
 **RLHF（Reinforcement Learning from Human Feedback，基于人类反馈的强化学习）** 是一种用于训练机器学习模型（特别是大型语言模型）的技术方法。它的核心思想是让模型通过与人类的互动反馈来学习和优化自身行为。
 

@@ -5,9 +5,9 @@ tags:
   - 元芳
   - DeepSearch
   - LLM
-  - tools
-categories: 果冻的航海日志
+  - Tools
 cover: ./img/logoZiyouzhiyi.jpg
+categories: AI
 ---
 ## 实现过程
 

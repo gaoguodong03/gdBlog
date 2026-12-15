@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Intent Recognition &amp; Routing Cover</title>
+  <desc id="desc">Diagram showing user query routed through an intent classifier to specialized handlers.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <path d="M0 0 L1200 0 L1200 130 C920 155 620 105 0 148 Z" fill="#0f172a"/>
+  <text x="76" y="76" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#ffffff">Intent Recognition &amp; Routing</text>
+  <text x="76" y="114" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#94a3b8">Query Understanding · Classification · Tool Dispatch</text>
+
+  <g transform="translate(86 290)">
+    <rect x="0" y="-48" width="210" height="96" rx="16" fill="#eef2ff" stroke="#4f46e5" stroke-width="3"/>
+    <text x="105" y="-4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#312e81">User Query</text>
+    <text x="105" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#4338ca">Input / Context</text>
+  </g>
+
+  <line x1="296" y1="290" x2="416" y2="290" stroke="#64748b" stroke-width="4"/>
+  <polygon points="416,282 432,290 416,298" fill="#64748b"/>
+
+  <g transform="translate(432 230)">
+    <rect x="0" y="0" width="248" height="120" rx="20" fill="#0f766e"/>
+    <text x="124" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Intent Router</text>
+    <text x="124" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ccfbf1">Rules + Embedding + LLM</text>
+  </g>
+
+  <path d="M680 290 C750 290 750 185 820 185" fill="none" stroke="#0f766e" stroke-width="3.5"/>
+  <path d="M680 290 L820 290" fill="none" stroke="#0f766e" stroke-width="3.5"/>
+  <path d="M680 290 C750 290 750 395 820 395" fill="none" stroke="#0f766e" stroke-width="3.5"/>
+
+  <g transform="translate(820 143)">
+    <rect x="0" y="0" width="286" height="84" rx="14" fill="#ecfeff" stroke="#0891b2" stroke-width="2.5"/>
+    <text x="24" y="36" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#155e75">RAG / Knowledge</text>
+    <text x="24" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0e7490">Semantic Search &amp; Recall</text>
+  </g>
+  <g transform="translate(820 248)">
+    <rect x="0" y="0" width="286" height="84" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+    <text x="24" y="36" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#92400e">Tool / API Call</text>
+    <text x="24" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#b45309">Structured Action Dispatch</text>
+  </g>
+  <g transform="translate(820 353)">
+    <rect x="0" y="0" width="286" height="84" rx="14" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2.5"/>
+    <text x="24" y="36" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5b21b6">Direct Chat / Clarify</text>
+    <text x="24" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#6d28d9">Slot Filling &amp; Fallback</text>
+  </g>
+</svg>
