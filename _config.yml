@@ -147,3 +147,9 @@ hide_posts:
   # blocklist_generators: ['*']
   blocklist_generators: ['index']
 
+# Keep the public search URL stable across clean installs.
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: striptags

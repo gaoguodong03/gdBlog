@@ -21,6 +21,8 @@ git push
 
 ## 维护
 
+文章的更新时间取自最近一次修改该文件的 Git 提交。迁移时导入的文章在首次修改前沿用原网页的更新时间。
+
 - GitHub 仓库默认分支为 `main`，Settings → Pages → Source 选择 GitHub Actions。`github-pages` 环境允许 `main` 部署。部署使用 GitHub 自动签发的令牌，无需个人密钥。
 - [随手传每日检测](.github/workflows/transfer-check.yml) 独立运行，使用仓库 Secret。博客构建不读取该密码。
 - 日常回退可以在 `main` 上用 `git revert <提交号>` 后推送。需要恢复迁移前的静态站时，将 Pages 来源切回 **Deploy from a branch**，选择 `master` 和 `/ (root)`。保留该分支，不向它推送源码。
