@@ -1,0 +1,68 @@
+# 按着以下格式进行添加
+- class_name: 链接快速访问
+  link_list:
+    - name: LeetCode
+      link: https://leetcode.cn/studyplan/top-100-liked/
+      avatar: ../img/logoLeetCode.jpg
+      descr: LeetCode 100 题
+    - name: 北邮人论坛
+      link: https://bbs.byr.cn/
+      avatar: ../img/logoBupt.jpg
+      descr: 北邮人论坛
+    - name: 北邮人PT
+      link: https://byr.pt/index.php
+      avatar: ../img/logoBupt.jpg  
+      descr: 北邮人PT
+    - name: 1Panel
+      link: http://10.29.25.127:8096/erp
+      avatar: ../img/logoZiyouzhiyi.jpg
+      descr: 1Panel
+    - name: 北邮WebVPN
+      link: https://webvpn.bupt.edu.cn/login
+      avatar: ../img/logoBupt.jpg
+      descr: 北邮WebVPN
+    - name: 自邮之翼主页
+      link: http://www.free4inno.com/
+      avatar: ../img/logoZiyouzhiyi.jpg
+      descr: 自邮之翼
+    - name: 书童四九
+      link: http://10.29.25.127:8100/login
+      avatar: ../img/logoZiyouzhiyi.jpg
+      descr: 书童四九
+    - name: 中关村元芳studio
+      link: https://yf.free4inno.com/#/login?redirect=%2Fapp_management%2Findex
+      avatar: ../img/logoZiyouzhiyi.jpg
+      descr: 中关村元芳studio
+    - name: 中关村元芳chat
+      link: https://chat.free4inno.com/#/login?redirect=%2Fdashboard
+      avatar: ../img/logoZiyouzhiyi.jpg
+      descr: 中关村元芳chat
+    - name: 自邮之翼飞书
+      link: https://free4inno.feishu.cn/wiki/CxV0wuVATi8Z0hk6wF8cWgzCnTb
+      avatar: ../img/logoZiyouzhiyi.jpg  
+      descr: 自邮之翼飞书
+    - name: 北邮元芳
+      link: https://yuanfang.bupt.edu.cn/studio/#/app_management/index
+      avatar: ../img/logoZiyouzhiyi.jpg  
+      descr: 北邮元芳
+    - name: 北邮元芳chat
+      link: https://yuanfang.bupt.edu.cn/#/dashboard
+      avatar: ../img/logoZiyouzhiyi.jpg
+      descr: 北邮元芳chat
+    - name: folo
+      link: https://app.folo.is/timeline/articles/all/pending
+      avatar: ../img/logofolo.svg
+      descr: folo
+    - name: News Minimalist
+      link: https://www.newsminimalist.com/
+      avatar: ../img/logoNewMini.png
+      descr: News Minimalist
+    - name: 小红书创作平台
+      link: https://creator.xiaohongshu.com/publish/publish?source=official&published=true
+      avatar: ../img/logoRed.png
+      descr: 小红书创作平台
+    - name: feedly
+      link: https://feedly.com/i/my/me
+      avatar: ../img/logoRed.png
+      descr: feedly
+

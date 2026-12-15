@@ -1,0 +1,28 @@
+# Public source branch. Keep local notes, editor data, build output and
+# migration scripts outside Git unless explicitly added to this list.
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/_config.yml
+!/_config.butterfly.yml
+!/package.json
+!/package-lock.json
+!/deploy.sh
+!/DEPLOY.md
+!/scaffolds/
+!/source/
+!/themes/
+
+/source/_drafts/
+/source/inbox/
+/source/_posts/ObsidianPicture/
+/themes/butterfly/.github/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+*.pem
+*.key

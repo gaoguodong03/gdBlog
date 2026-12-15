@@ -1,0 +1,34 @@
+# Default behavior: normalize line endings for text files.
+* text=auto
+
+# Keep common text files as LF in repository.
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.xml text eol=lf
+*.sh text eol=lf
+*.pug text eol=lf
+*.styl text eol=lf
+*.svg text eol=lf
+
+# Mark binary assets to avoid line-ending conversion.
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.gif -text
+*.ico -text
+*.webp -text
+*.woff -text
+*.woff2 -text
+*.ttf -text
+*.eot -text
+*.otf -text
+*.mp4 -text
+*.webm -text
+*.zip -text
+*.gz -text
