@@ -28,3 +28,16 @@ Thumbs.db
 .env.*
 *.pem
 *.key
+
+# Stream video from the source platform. Never track local media.
+*.[mM][pP]4
+*.[wW][eE][bB][mM]
+*.[mM][oO][vV]
+*.[mM][kK][vV]
+*.[mM]4[vV]
+*.[aA][vV][iI]
+*.[fF][lL][vV]
+*.[mM]3[uU]8
+*.[mM]4[sS]
+*.[mM][pP]3
+*.[wW][aA][vV]
