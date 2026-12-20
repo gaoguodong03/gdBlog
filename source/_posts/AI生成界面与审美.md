@@ -9,7 +9,7 @@ cover: ./img/logoAgent.png
 description: "功能可以快速复刻，体验还能成为产品的优势吗？从弹窗的阻尼到用户的审美习惯，回看鲸言鲸语的预测。"
 ---
 
-<iframe title="鲸言鲸语.｜软件越来越丑，我们为什么可能不介意？" src="https://open.douyin.com/player/video?vid=7720485160189168906&amp;autoplay=1&amp;muted=1" style="display:block;width:100%;aspect-ratio:16/9;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<iframe title="鲸言鲸语.｜软件越来越丑，我们为什么可能不介意？" src="https://open.douyin.com/player/video?vid=7720485160189168906&amp;autoplay=1&amp;muted=1&amp;mode=mobile&amp;width=100vw&amp;height=100vh" scrolling="no" style="display:block;width:100%;max-width:324px;max-width:clamp(270px,45svh - 45px,324px);height:auto;aspect-ratio:9/20;margin:0 auto 20px;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 [在抖音看原片 · 鲸言鲸语.](https://www.douyin.com/video/7720485160189168906) · 如未自动播放，请点击播放器。
 

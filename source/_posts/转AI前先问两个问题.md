@@ -9,7 +9,7 @@ cover: ./img/cover-intent.svg
 description: "Luna 提醒转岗者慎看两类岗位。一个依赖公司的组织复杂度，一个依赖模型暂时做不到的事。"
 ---
 
-<iframe title="Luna 的时代观察室｜想转 AI？先问这份工作解决了谁的问题" src="https://open.douyin.com/player/video?vid=7720574525145926927&amp;autoplay=1&amp;muted=1" style="display:block;width:100%;aspect-ratio:16/9;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<iframe title="Luna 的时代观察室｜想转 AI？先问这份工作解决了谁的问题" src="https://open.douyin.com/player/video?vid=7720574525145926927&amp;autoplay=1&amp;muted=1&amp;mode=mobile&amp;width=100vw&amp;height=100vh" scrolling="no" style="display:block;width:100%;max-width:324px;max-width:clamp(270px,45svh - 45px,324px);height:auto;aspect-ratio:9/20;margin:0 auto 20px;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 [在抖音看原片 · Luna 的时代观察室](https://www.douyin.com/video/7720574525145926927) · 如未自动播放，请点击播放器。
 

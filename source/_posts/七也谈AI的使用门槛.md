@@ -9,7 +9,7 @@ cover: ./img/logoAIAgent.png
 description: "从云同步到搜索框，为什么软件越来越容易上手，人依然需要学习？"
 ---
 
-<iframe title="七也｜七也谈 AI 的使用门槛：只剩一个输入框，还要学什么？" src="https://open.douyin.com/player/video?vid=7710238028819680547&amp;autoplay=1&amp;muted=1" style="display:block;width:100%;aspect-ratio:16/9;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<iframe title="七也｜七也谈 AI 的使用门槛：只剩一个输入框，还要学什么？" src="https://open.douyin.com/player/video?vid=7710238028819680547&amp;autoplay=1&amp;muted=1&amp;mode=mobile&amp;width=100vw&amp;height=100vh" scrolling="no" style="display:block;width:100%;max-width:324px;max-width:clamp(270px,45svh - 45px,324px);height:auto;aspect-ratio:9/20;margin:0 auto 20px;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 [在抖音看原片 · 七也](https://www.douyin.com/video/7710238028819680547) · 如未自动播放，请点击播放器。
 

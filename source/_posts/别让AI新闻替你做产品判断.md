@@ -9,7 +9,7 @@ cover: ./img/cover-conference.svg
 description: "大厂发布了同类功能，自己的产品还值得继续做吗？一分钟讲座摘录，附一份动手验证清单。"
 ---
 
-<iframe title="AstroAI（星辰AI）｜别让 AI 新闻替你做产品判断" src="https://open.douyin.com/player/video?vid=7721055135224433939&amp;autoplay=1&amp;muted=1" style="display:block;width:100%;aspect-ratio:16/9;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<iframe title="AstroAI（星辰AI）｜别让 AI 新闻替你做产品判断" src="https://open.douyin.com/player/video?vid=7721055135224433939&amp;autoplay=1&amp;muted=1&amp;mode=mobile&amp;width=100vw&amp;height=100vh" scrolling="no" style="display:block;width:100%;max-width:324px;max-width:clamp(270px,45svh - 45px,324px);height:auto;aspect-ratio:9/20;margin:0 auto 20px;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 [在抖音看原片 · AstroAI（星辰AI）](https://www.douyin.com/video/7721055135224433939) · 如未自动播放，请点击播放器。
 
